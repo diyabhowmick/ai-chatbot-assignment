@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-dotenv
+requests
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
+transformers
+torch
